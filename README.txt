@@ -28,3 +28,5 @@ Before publishing
 - Ask the shop to confirm its service list, timings and contact number.
 - Add the shop's own work photos and get permission to use them.
 - Confirm whether the business wants to show the public review count/rating.
+
+Photo update: Added the seven images supplied by the user in assets/. The shop signboard is displayed above the hero, and six supplied interior/fitting photos are used in the work gallery and hero feature. WhatsApp number and listing information remain as in the initial build; please confirm them with the shop before launch.
